@@ -1,0 +1,13 @@
+# flintbox local ignores (6859a6)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+.mypy_cache/
+coverage.xml
+.ruff_cache/
